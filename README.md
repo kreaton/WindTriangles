@@ -7,7 +7,7 @@
 ![Installable web app](https://img.shields.io/badge/PWA-installable-lightgrey)
 [![GitHub stars](https://img.shields.io/github/stars/kreaton/WindTriangles?style=flat&logo=github&color=yellow)](https://github.com/kreaton/WindTriangles/stargazers)
 
-⭐ If WindTriangles earns a place on your machine, [star it on GitHub](https://github.com/kreaton/WindTriangles) — it's free, made by one developer, and stars are how other people find it.
+⭐ If WindTriangles earns a place on your machine, [star it on GitHub](https://github.com/kreaton/WindTriangles) — it's free, made by one developer, and stars are how other people find it. I'd also be grateful if you [buy me a coffee ☕](https://www.buymeacoffee.com/phejndorf) to show your appreciation.
 
 ![WindTriangles: the compass course to steer, with current, wind and leeway](images/banner.png)
 
